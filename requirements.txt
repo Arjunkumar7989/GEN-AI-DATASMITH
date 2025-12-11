@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+Pillow
+pytesseract
+pdfplumber
+easyocr
+whisper
+speechrecognition
+aiofiles
+pytest
+requests
+jinja2
